@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Belajar Javascript</title>
+    <style>
+        #kotak1 {
+            width: 250px;
+            padding: 10px;
+            border: 2px solid blue;
+            background-color: pink;
+        }
+    </style>
+    <script>
+        function jumlahkan(){
+            let bil1 = Number(document.getElementById("bil1").value);
+            console.log("bilangan 1: " + bil1);
+            let bil2 = Number(document.getElementById("bil2").value);
+            console.log("bilangan 2:" + bil2);
+            let hasil = parseFloat(bil1) +parseFloat (bil2);
+            let area_hasil = document.getElementById("hasil");
+            area_hasil.innerHTML = hasil;
+        }
+    </script>
+</head>
+<body onload="run()">
+    <h1>calculator sederhana</h1>
+    <div id="kotak1">
+        <label>bilangan 1 : </label>
+        <input type="number" id="bil1" value="0" />
+        <br>+
+        <br>
+        <label>bilangan 2 : </label>
+        <input type="number" id="bil2" value="0" />
+        <br>
+        <button onclick="jumlahkan()">hitung</button>
+        <hr />
+        <div><strong>Hasil:</strong> <span id="hasil">0</span></div>
+    </div>
+</body>
+</html>

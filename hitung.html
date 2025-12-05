@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="in"></label>
+    <input type="number" id="in">
+    <h1>+</h1>
+    <label for="out"></label>
+    <input type="number" id="out">
+    <h2>=</h2>
+    <span id="hasil"></span>
+    <br>
+    <button type="button" onclick="hitung()">jumlah</button> 
+
+    <script>
+        function hitung() {
+            let a = document.getElementById("in").value;
+            let b = document.getElementById("out").value;
+            let h = Number(a) + Number(b);
+            document.getElementById("hasil").innerHTML = "hasil = " + h;
+        }
+    </script>
+</body>
+</html>
